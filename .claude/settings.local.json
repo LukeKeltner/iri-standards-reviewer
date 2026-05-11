@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(pip install *)",
+      "Bash(python -m py_compile scripts/prompt.py scripts/review.py)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -m py_compile scripts/prompt.py scripts/review.py)",
+      "Bash(python3 -m py_compile scripts/review.py)"
+    ]
+  }
+}
